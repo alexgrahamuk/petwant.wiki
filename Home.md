@@ -1,0 +1,1 @@
+All about these camera boards. To be filled in. (mail me if urgent, used alot in cheap chinese cameras)
